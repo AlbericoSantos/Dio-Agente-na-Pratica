@@ -78,20 +78,20 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="692" height="582" alt="image" src="https://github.com/user-attachments/assets/6dcc330f-899b-4a25-80f3-f424f3253d25" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="726" height="598" alt="image" src="https://github.com/user-attachments/assets/b8a91c72-3311-4006-a7dd-07af483976c7" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="770" height="577" alt="image" src="https://github.com/user-attachments/assets/54ecf6fb-7933-495b-9f3c-999894d54303" />
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="683" height="618" alt="image" src="https://github.com/user-attachments/assets/0150f324-9870-49cc-8b65-e02cbc23d2ed" />
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi muito proveitoso o aprendizado com o Dio Agent, pois ele nao e apenas uma IA mas uma ajudante nas terefas.
